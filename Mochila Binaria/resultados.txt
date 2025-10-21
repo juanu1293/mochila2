@@ -1,0 +1,397 @@
+=== RESULTADOS: Heurística Menor Capacidad Residual Libre ===
+Producto6 - Costo: 14.0 - Volumen: 15.0
+Producto10 - Costo: 9.0 - Volumen: 12.0
+Producto4 - Costo: 3.0 - Volumen: 11.0
+Volumen total ocupado: 38.0
+Costo total: 26.0
+Vector solución: [0, 0, 0, 1, 0, 1, 0, 0, 0, 1]
+Orden de selección: ['Producto6', 'Producto10', 'Producto4']
+
+=== RESULTADOS: Heurística Menor Capacidad Residual Libre ===
+Producto6 - Costo: 14.0 - Volumen: 15.0
+Producto10 - Costo: 9.0 - Volumen: 12.0
+Producto4 - Costo: 3.0 - Volumen: 11.0
+Volumen total ocupado: 38.0
+Costo total: 26.0
+Vector solución: [0, 0, 0, 1, 0, 1, 0, 0, 0, 1]
+Orden de selección: ['Producto6', 'Producto10', 'Producto4']
+
+=== RESULTADOS: Heurística Menor Capacidad Residual Libre ===
+Producto       Costo     Volumen   
+----------------------------------------
+Producto6      14.0      15.0      
+Producto10     9.0       12.0      
+Producto4      3.0       11.0      
+----------------------------------------
+Volumen total ocupado: 38.0
+Costo total: 26.0
+Vector solución: [0, 0, 0, 1, 0, 1, 0, 0, 0, 1]
+
+=== RESULTADOS: Heurística Menor Capacidad Residual Libre ===
+Producto       Costo     Volumen   
+----------------------------------------
+Producto6      14.0      15.0      
+Producto10     9.0       12.0      
+Producto4      3.0       11.0      
+----------------------------------------
+Volumen total ocupado: 38.0
+Costo total: 26.0
+Vector solución: [0, 0, 0, 1, 0, 1, 0, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+k1 = 0.30 | k2 = 0.70
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.70       
+Producto10     9.0       12.0      11.10       
+Producto7      10.0      9.0       9.30        
+--------------------------------------------------
+Volumen total ocupado: 36.0
+Costo total: 33.0
+Vector solución: [0, 0, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+k1 = 0.50 | k2 = 0.50
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.50       
+Producto10     9.0       12.0      10.50       
+Producto7      10.0      9.0       9.50        
+--------------------------------------------------
+Volumen total ocupado: 36.0
+Costo total: 33.0
+Vector solución: [0, 0, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+k1 = 0.40 | k2 = 0.60
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.60       
+Producto10     9.0       12.0      10.80       
+Producto7      10.0      9.0       9.40        
+--------------------------------------------------
+Volumen total ocupado: 36.0
+Costo total: 33.0
+Vector solución: [0, 0, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+k1 = 0.30 | k2 = 0.70
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.70       
+Producto10     9.0       12.0      11.10       
+Producto7      10.0      9.0       9.30        
+Producto2      6.0       4.0       4.60        
+--------------------------------------------------
+Volumen total ocupado: 40.0
+Costo total: 39.0
+Vector solución: [0, 1, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+k1 = 0.40 | k2 = 0.60
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.60       
+Producto10     9.0       12.0      10.80       
+Producto7      10.0      9.0       9.40        
+Producto2      6.0       4.0       4.80        
+--------------------------------------------------
+Volumen total ocupado: 40.0
+Costo total: 39.0
+Vector solución: [0, 1, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+k1 = 0.70 | k2 = 0.30
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.30       
+Producto10     9.0       12.0      9.90        
+Producto7      10.0      9.0       9.70        
+Producto2      6.0       4.0       5.40        
+--------------------------------------------------
+Volumen total ocupado: 40.0
+Costo total: 39.0
+Vector solución: [0, 1, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+k1 = 0.60 | k2 = 0.40
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.40       
+Producto10     9.0       12.0      10.20       
+Producto7      10.0      9.0       9.60        
+Producto2      6.0       4.0       5.20        
+--------------------------------------------------
+Volumen total ocupado: 40.0
+Costo total: 39.0
+Vector solución: [0, 1, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+k1 = 0.40 | k2 = 0.60
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.60       
+Producto10     9.0       12.0      10.80       
+Producto7      10.0      9.0       9.40        
+Producto2      6.0       4.0       4.80        
+--------------------------------------------------
+Volumen total ocupado: 40.0
+Costo total: 39.0
+Vector solución: [0, 1, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+k1 = 0.50 | k2 = 0.50
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.50       
+Producto10     9.0       12.0      10.50       
+Producto7      10.0      9.0       9.50        
+Producto2      6.0       4.0       5.00        
+--------------------------------------------------
+Volumen total ocupado: 40.0
+Costo total: 39.0
+Vector solución: [0, 1, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+Iteración 1 - k1=0.40, k2=0.60
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.60       
+Producto10     9.0       12.0      10.80       
+Producto7      10.0      9.0       9.40        
+Producto2      6.0       4.0       4.80        
+--------------------------------------------------
+Volumen total ocupado: 40.0
+Costo total: 39.0
+Vector solución: [0, 1, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+Iteración 2 - k1=0.50, k2=0.50
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.50       
+Producto10     9.0       12.0      10.50       
+Producto7      10.0      9.0       9.50        
+Producto2      6.0       4.0       5.00        
+--------------------------------------------------
+Volumen total ocupado: 40.0
+Costo total: 39.0
+Vector solución: [0, 1, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+Iteración 3 - k1=0.60, k2=0.40
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.40       
+Producto10     9.0       12.0      10.20       
+Producto7      10.0      9.0       9.60        
+Producto2      6.0       4.0       5.20        
+--------------------------------------------------
+Volumen total ocupado: 40.0
+Costo total: 39.0
+Vector solución: [0, 1, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== MEJOR ITERACIÓN (Mayor combinación lineal) ===
+k1=0.40, k2=0.60
+Volumen total ocupado: 40.0
+Costo total: 39.0
+Vector solución: [0, 1, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+Iteración 1 - k1=0.10, k2=0.90
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.90       
+Producto10     9.0       12.0      11.70       
+Producto4      3.0       11.0      10.20       
+--------------------------------------------------
+Volumen total ocupado: 38.0
+Costo total: 26.0
+Vector solución: [0, 0, 0, 1, 0, 1, 0, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+Iteración 2 - k1=0.20, k2=0.80
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.80       
+Producto10     9.0       12.0      11.40       
+Producto4      3.0       11.0      9.40        
+--------------------------------------------------
+Volumen total ocupado: 38.0
+Costo total: 26.0
+Vector solución: [0, 0, 0, 1, 0, 1, 0, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Combinación Lineal ===
+Iteración 3 - k1=0.30, k2=0.70
+Producto       Costo     Volumen   ValorComb   
+--------------------------------------------------
+Producto6      14.0      15.0      14.70       
+Producto10     9.0       12.0      11.10       
+Producto7      10.0      9.0       9.30        
+Producto2      6.0       4.0       4.60        
+--------------------------------------------------
+Volumen total ocupado: 40.0
+Costo total: 39.0
+Vector solución: [0, 1, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== MEJOR ITERACIÓN (Mayor combinación lineal) ===
+k1=0.30, k2=0.70
+Volumen total ocupado: 40.0
+Costo total: 39.0
+Vector solución: [0, 1, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Azar ===
+Semilla usada: 2
+Producto       Costo     Volumen   
+----------------------------------------
+Producto6      14.0      15.0      
+Producto10     9.0       12.0      
+Producto4      3.0       11.0      
+----------------------------------------
+Volumen total ocupado: 38.0
+Costo total: 26.0
+Vector solución: [0, 0, 0, 1, 0, 1, 0, 0, 0, 1]
+
+=== RESULTADOS: Heurística Azar ===
+Semilla usada: 2
+Orden de eliminación aleatoria:
+1. Producto1
+2. Producto6
+3. Producto5
+4. Producto8
+5. Producto2
+6. Producto3
+
+Productos finales seleccionados:
+Producto       Costo     Volumen   
+----------------------------------------
+Producto10     9.0       12.0      
+Producto4      3.0       11.0      
+Producto7      10.0      9.0       
+Producto9      10.0      6.0       
+----------------------------------------
+Volumen total ocupado: 38.0
+Costo total: 32.0
+Vector solución: [0, 0, 0, 1, 0, 0, 1, 0, 1, 1]
+
+=== RESULTADOS: Heurística Menor Costo ===
+Producto       Costo     Volumen   
+----------------------------------------
+Producto4      3.0       11.0      
+Producto8      4.0       8.0       
+Producto1      5.0       8.0       
+Producto2      6.0       4.0       
+Producto3      6.0       3.0       
+Producto5      6.0       3.0       
+----------------------------------------
+Volumen total ocupado: 37.0
+Costo total: 30.0
+Vector solución: [1, 1, 1, 1, 1, 0, 0, 1, 0, 0]
+
+=== RESULTADOS: Heurística Menor Costo ===
+Orden de eliminación:
+1. Producto4
+2. Producto8
+3. Producto1
+4. Producto2
+5. Producto3
+6. Producto5
+7. Producto10
+
+Productos finales seleccionados:
+Producto       Costo     Volumen   
+----------------------------------------
+Producto6      14.0      15.0      
+Producto7      10.0      9.0       
+Producto9      10.0      6.0       
+----------------------------------------
+Volumen total ocupado: 30.0
+Costo total: 34.0
+Vector solución: [0, 0, 0, 0, 0, 1, 1, 0, 1, 0]
+
+=== RESULTADOS: Heurística Menor Combinación Lineal (Iteración 1) ===
+k1=0.50, k2=0.50
+Orden de eliminación:
+1. Producto3
+2. Producto5
+3. Producto2
+4. Producto8
+5. Producto1
+6. Producto4
+7. Producto9
+
+Productos finales seleccionados:
+Producto       Costo     Volumen   
+----------------------------------------
+Producto6      14.0      15.0      
+Producto7      10.0      9.0       
+Producto10     9.0       12.0      
+----------------------------------------
+Volumen total ocupado: 36.0
+Costo total: 33.0
+Vector solución: [0, 0, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Menor Combinación Lineal (Iteración 2) ===
+k1=0.30, k2=0.70
+Orden de eliminación:
+1. Producto3
+2. Producto5
+3. Producto2
+4. Producto8
+5. Producto1
+6. Producto9
+7. Producto4
+
+Productos finales seleccionados:
+Producto       Costo     Volumen   
+----------------------------------------
+Producto6      14.0      15.0      
+Producto7      10.0      9.0       
+Producto10     9.0       12.0      
+----------------------------------------
+Volumen total ocupado: 36.0
+Costo total: 33.0
+Vector solución: [0, 0, 0, 0, 0, 1, 1, 0, 0, 1]
+
+=== RESULTADOS: Heurística Mayor Volumen ===
+Orden de eliminación:
+1. Producto6
+2. Producto10
+3. Producto4
+4. Producto7
+
+Productos finales seleccionados:
+Producto       Costo     Volumen   
+----------------------------------------
+Producto1      5.0       8.0       
+Producto2      6.0       4.0       
+Producto3      6.0       3.0       
+Producto5      6.0       3.0       
+Producto8      4.0       8.0       
+Producto9      10.0      6.0       
+----------------------------------------
+Volumen total ocupado: 32.0
+Costo total: 37.0
+Vector solución: [1, 1, 1, 0, 1, 0, 0, 1, 1, 0]
+
+=== RESULTADOS: Heurística Menor Costo/Volumen ===
+Orden de eliminación:
+1. Producto4
+2. Producto8
+3. Producto1
+4. Producto10
+
+Productos finales seleccionados:
+Producto       Costo     Volumen   
+----------------------------------------
+Producto2      6.0       4.0       
+Producto3      6.0       3.0       
+Producto5      6.0       3.0       
+Producto6      14.0      15.0      
+Producto7      10.0      9.0       
+Producto9      10.0      6.0       
+----------------------------------------
+Volumen total ocupado: 40.0
+Costo total: 52.0
+Vector solución: [0, 1, 1, 0, 1, 1, 1, 0, 1, 0]
+

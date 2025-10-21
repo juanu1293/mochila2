@@ -1,0 +1,53 @@
+
+=== RESULTADOS: Heurística de Azar ===
+Capacidad de mochila: 9.0
+Semilla usada: 3
+
+Producto        Costo      Volumen   
+----------------------------------------
+Producto2       6.0        4.0       
+----------------------------------------
+Volumen total ocupado: 4.0
+Costo total: 6.0
+Vector solución: [0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+==================================================
+
+=== RESULTADOS: Heurística de Menor Volumen ===
+Capacidad de mochila: 15.0
+
+Producto        Costo      Volumen   
+----------------------------------------
+Producto3       6.0        3.0       
+Producto5       6.0        3.0       
+Producto9       10.0       6.0       
+----------------------------------------
+Volumen total ocupado: 12.0
+Costo total: 22.0
+Vector solución: [0, 1, 0, 1, 0, 0, 0, 1, 0]
+========================================
+
+=== RESULTADOS: Heurística de Mayor Costo/Volumen ===
+Capacidad de mochila: 16.0
+
+Producto        Costo      Volumen    C/V       
+--------------------------------------------------
+Producto7       10.0       9.0        1.111     
+--------------------------------------------------
+Volumen total ocupado: 9.0
+Costo total: 10.0
+Vector solución: [0, 0, 0, 1, 0, 0]
+==================================================
+
+=== RESULTADOS: Descomposición en sub-mochilas ===
+Capacidad total original: 40.0
+Volumen total ocupado (todas sub-mochilas): 25.0
+Costo total (todas sub-mochilas): 38.0
+Vector solución global: [0, 1, 1, 0, 1, 0, 1, 0, 1, 0]
+==================================================
+
+=== MEJOR RESULTADO GLOBAL ===
+Heurística ganadora: Dividir en sub mochilas
+Volumen total: 25.0
+Costo total: 38.0
+Vector solución: [0, 1, 1, 0, 1, 0, 1, 0, 1, 0]
+========================================
